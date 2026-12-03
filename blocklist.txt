@@ -146,3 +146,5 @@ coproxy.io
 1games.io
 freegames.com
 learnbridge.institute
+pizzaedition.io
+pizzaedition.com
